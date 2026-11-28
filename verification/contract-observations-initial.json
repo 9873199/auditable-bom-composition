@@ -1,0 +1,75 @@
+{
+  "composition": {
+    "explicitly_rejected": false,
+    "input": [
+      {
+        "aggregate": "complete",
+        "assemblies": [
+          "component-1"
+        ]
+      }
+    ],
+    "output_compositions": null,
+    "audit_compositions": {}
+  },
+  "namespace_collision": {
+    "inputs": [
+      [
+        "a",
+        "b/c"
+      ],
+      [
+        "a/b",
+        "c"
+      ]
+    ],
+    "output_refs": [
+      "a/b/c",
+      "a/b/c"
+    ]
+  },
+  "nested_extension": {
+    "explicitly_rejected": false,
+    "output": {
+      "components": [
+        {
+          "bom-ref": "A/component-1",
+          "name": "alpha",
+          "type": "library",
+          "version": "1.0"
+        }
+      ],
+      "metadata": {
+        "timestamp": "1970-01-01T00:00:00+00:00"
+      },
+      "properties": [
+        {
+          "name": "cdx:python-lib:composition:composition",
+          "value": "{\"sources\": [\"A\"]}"
+        },
+        {
+          "name": "cdx:python-lib:composition:source",
+          "value": "{\"kind\": \"component\", \"composedRef\": \"A/component-1\", \"source\": \"A\", \"originalRef\": \"component-1\"}"
+        },
+        {
+          "name": "cdx:python-lib:composition:source",
+          "value": "{\"kind\": \"vulnerability\", \"composedRef\": \"A/vuln-1\", \"source\": \"A\", \"originalRef\": null}"
+        }
+      ],
+      "serialNumber": "urn:uuid:9f20d691-7476-462e-afaf-8f0bdf1a6062",
+      "version": 1,
+      "vulnerabilities": [
+        {
+          "affects": [
+            {
+              "ref": "A/component-1"
+            }
+          ],
+          "bom-ref": "A/vuln-1",
+          "id": "CVE-2099-0001"
+        }
+      ]
+    },
+    "audit_dropped": []
+  }
+}

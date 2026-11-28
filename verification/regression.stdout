@@ -1,0 +1,23 @@
+................................................................ [ 81%]
+...............                                                          [100%]
+============================== warnings summary ===============================
+tests/test_model_bom.py::TestBomMetaData::test_basic_bom_metadata
+tests/test_model_bom.py::TestBomMetaData::test_bom_metadata_sorting
+tests/test_model_bom.py::TestBomMetaData::test_bom_metadata_sorting
+tests/test_model_bom.py::TestBomMetaData::test_bom_metadata_sorting
+tests/test_model_bom.py::TestBom::test_bom_get_vulnerabilities_by_bom_ref
+tests/test_model_bom.py::TestBom::test_bom_get_vulnerabilities_by_bom_ref_negative
+tests/test_model_bom.py::TestBom::test_bom_with_vulnerabilities
+  D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\replay-source\cyclonedx\model\tool.py:243: SchemaDeprecationWarning1Dot5: `@.tools` is deprecated from CycloneDX v1.5 onwards. Please use `@.components` and `@.services` instead.
+    SchemaDeprecationWarning1Dot5._warn('@.tools', '@.components` and `@.services')
+
+tests/test_model_bom.py::TestBomMetaData::test_basic_bom_metadata
+  D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\replay-source\cyclonedx\model\bom.py:295: SchemaDeprecationWarning1Dot6: `bom.metadata.manufacture` is deprecated from CycloneDX v1.6 onwards. Please use `bom.metadata.component.manufacturer` instead.
+    SchemaDeprecationWarning1Dot6._warn('bom.metadata.manufacture', 'bom.metadata.component.manufacturer')
+
+tests/test_model_bom.py: 11 warnings
+  D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\replay-source\cyclonedx\model\component.py:1191: SchemaDeprecationWarning1Dot6: `@.author` is deprecated from CycloneDX v1.6 onwards. Please use `@.authors` or `@.manufacturer` instead.
+    SchemaDeprecationWarning1Dot6._warn('@.author', '@.authors` or `@.manufacturer')
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+79 passed, 19 warnings, 8 subtests passed in 2.72s

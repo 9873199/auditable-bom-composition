@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\execution-security30-20261125-r1\\runtime-tasks\\bom-composition\\env\\Scripts\\python.exe",
+    "-B",
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\contract_bom.py",
+    "D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\replay-source"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442",
+  "exit_code": 1
+}

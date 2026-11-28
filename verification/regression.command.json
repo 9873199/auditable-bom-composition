@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\execution-security30-20261125-r1\\runtime-tasks\\bom-composition\\env\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_contrib/test_bom_composition.py",
+    "tests/test_model_bom.py",
+    "tests/test_model_bom_ref.py",
+    "tests/test_model_dependency.py",
+    "-o",
+    "addopts=",
+    "-o",
+    "cache_dir=D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\pytest-cache",
+    "--disable-socket",
+    "--basetemp=D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\pytest",
+    "--junitxml=D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\regression.xml"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\security-selected30-20261129-r1\\evaluation\\uid12442\\replay-source",
+  "exit_code": 0
+}

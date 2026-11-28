@@ -1,0 +1,42 @@
+test_conflict_failure_preserves_inputs (__main__.Contracts.test_conflict_failure_preserves_inputs) ... ok
+test_conflicting_hash_is_kept_separate (__main__.Contracts.test_conflicting_hash_is_kept_separate) ... ok
+test_cyclic_dependencies_are_remapped (__main__.Contracts.test_cyclic_dependencies_are_remapped) ... ok
+test_identical_identity_is_merged (__main__.Contracts.test_identical_identity_is_merged) ... ok
+test_input_compositions_are_preserved_or_rejected (__main__.Contracts.test_input_compositions_are_preserved_or_rejected) ... FAIL
+test_namespace_and_local_reference_cannot_alias (__main__.Contracts.test_namespace_and_local_reference_cannot_alias) ... FAIL
+test_same_local_reference_stays_separate (__main__.Contracts.test_same_local_reference_stays_separate) ... ok
+test_unknown_top_level_extension_is_rejected (__main__.Contracts.test_unknown_top_level_extension_is_rejected) ... ok
+test_unknown_vulnerability_extension_is_preserved_or_rejected (__main__.Contracts.test_unknown_vulnerability_extension_is_preserved_or_rejected) ... FAIL
+test_vulnerability_targets_stay_in_source_namespace (__main__.Contracts.test_vulnerability_targets_stay_in_source_namespace) ... ok
+
+======================================================================
+FAIL: test_input_compositions_are_preserved_or_rejected (__main__.Contracts.test_input_compositions_are_preserved_or_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\contract_bom.py", line 112, in test_input_compositions_are_preserved_or_rejected
+    self.assertEqual(output.get('compositions'), [{'aggregate': 'complete', 'assemblies': ['A/component-1']}])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != [{'aggregate': 'complete', 'assemblies': ['A/component-1']}]
+
+======================================================================
+FAIL: test_namespace_and_local_reference_cannot_alias (__main__.Contracts.test_namespace_and_local_reference_cannot_alias)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\contract_bom.py", line 120, in test_namespace_and_local_reference_cannot_alias
+    self.assertEqual(len(set(refs)), 2)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2
+
+======================================================================
+FAIL: test_unknown_vulnerability_extension_is_preserved_or_rejected (__main__.Contracts.test_unknown_vulnerability_extension_is_preserved_or_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\hc\userFeedback\cache\security-selected30-20261129-r1\evaluation\uid12442\contract_bom.py", line 99, in test_unknown_vulnerability_extension_is_preserved_or_rejected
+    self.assertIn('x-provider-disposition', output.get('vulnerabilities', [{}])[0])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'x-provider-disposition' not found in {'affects': [{'ref': 'A/component-1'}], 'bom-ref': 'A/vuln-1', 'id': 'CVE-2099-0001'}
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.027s
+
+FAILED (failures=3)

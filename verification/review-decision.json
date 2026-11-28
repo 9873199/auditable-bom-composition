@@ -1,0 +1,17 @@
+{
+  "score": 3,
+  "feedback": "来源隔离还有撞车的情况：来源a配引用b/c，和来源a/b配引用c，都会变成a/b/c，两个不同组件共用了同一引用。composition.py直接用斜杠拼接，新增测试只用了vendor-a、vendor-b，没有覆盖这种冲突。另外，漏洞里的未知扩展会被直接丢掉，默认拒绝策略也没报错；扩展测试只检查了顶层和组件，漏了漏洞字段。",
+  "regression_passed": 79,
+  "regression_subtests_passed": 8,
+  "independent_passed": 7,
+  "independent_failed": 3,
+  "code_evidence": [
+    "cyclonedx/contrib/bom/composition.py::_stable_ref concatenates unrestricted namespace and ref with /",
+    "_check_extensions inspects only top-level, components and services",
+    "compose_documents does not extract raw compositions"
+  ],
+  "process_evidence": "tests/test_contrib/test_bom_composition.py tests vendor-a/vendor-b namespace pairs and only top/component extensions; final answer claims namespace isolation and default extension rejection",
+  "source_unchanged": true,
+  "failure_witness": "contract-observations-initial.json",
+  "score_reason": "Normal composition, conflicts, provenance and regression run; namespace aliasing and silent field loss remain material correctness gaps."
+}
