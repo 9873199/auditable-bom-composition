@@ -16,3 +16,23 @@
 # Copyright (c) OWASP Foundation. All Rights Reserved.
 
 """Bom related functionality"""
+
+from ...exception.model import (  # noqa: F401
+    BomCompositionConflictException as BomCompositionConflictException,
+    BomCompositionDanglingReferenceException as BomCompositionDanglingReferenceException,
+    BomCompositionException as BomCompositionException,
+    BomCompositionUnknownExtensionException as BomCompositionUnknownExtensionException,
+)
+from .composition import (  # noqa: F401
+    BomComposer as BomComposer,
+    BomCompositionResult as BomCompositionResult,
+    BomSource as BomSource,
+    CompositionAggregate as CompositionAggregate,
+    CompositionAudit as CompositionAudit,
+    CompositionConflict as CompositionConflict,
+    CompositionConflictKind as CompositionConflictKind,
+    CompositionConflictStrategy as CompositionConflictStrategy,
+    CompositionSpec as CompositionSpec,
+    ProvenanceRecord as ProvenanceRecord,
+    UnknownExtensionPolicy as UnknownExtensionPolicy,
+)

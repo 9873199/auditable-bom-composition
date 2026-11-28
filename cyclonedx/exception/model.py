@@ -143,3 +143,35 @@ class InvalidConfidenceException(CycloneDxModelException):
     The confidence of the evidence from 0 - 1, where 1 is 100% confidence.
     """
     pass
+
+
+class BomCompositionException(CycloneDxModelException):
+    """
+    Base class for all errors raised while composing (merging) multiple BOMs.
+    """
+    pass
+
+
+class BomCompositionConflictException(BomCompositionException):
+    """
+    Raised when two components that satisfy the same identity carry contradictory
+    data (for example equal PURL but different hashes) and the active conflict
+    strategy does not allow keeping both objects.
+    """
+    pass
+
+
+class BomCompositionDanglingReferenceException(BomCompositionException):
+    """
+    Raised when a reference (dependency, composition or vulnerability target)
+    cannot be remapped to any object known to the composed BOM.
+    """
+    pass
+
+
+class BomCompositionUnknownExtensionException(BomCompositionException):
+    """
+    Raised when an input document carries data that this library cannot model
+    (and therefore could not preserve), while the policy was to reject such data.
+    """
+    pass

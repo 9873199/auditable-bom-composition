@@ -4,6 +4,7 @@
 
 * [Build & Serialize](complex_serialize.py)
 * [Deserialize](complex_deserialize.py)
+* [Compose (merge) multiple supplier BOMs](bom_composition.py)
 
 ## Data models
 
